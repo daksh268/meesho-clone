@@ -1,0 +1,20 @@
+body{
+  margin : 0px;
+  padding-top: 127px;
+  font-family: Roboto,Arial;
+  overflow-x: hidden;
+}
+
+.products-for-you-head{
+  font-family: Roboto,arial;
+  height: 70px;
+}
+
+.products-for-you{
+  padding-top: 12px;
+  padding-left: 12px;
+  margin: 0px;
+  font-size: 200%;
+  font-weight: 400;
+  color: rgb(53, 52, 52);
+}

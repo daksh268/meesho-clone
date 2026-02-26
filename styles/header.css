@@ -1,0 +1,133 @@
+.header-nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+
+  background-color: white;
+}
+.header{
+  height: 72px;
+  margin: 0px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  border: 1px solid #ddd;
+  background: white;
+}
+.head-left{
+
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  margin-left: 65px;
+  padding-bottom: 5px;
+}
+.meesho{
+  width: 156px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.head-mid{
+  flex: 1;
+  margin-left: 35px;
+  max-width: 790px;
+  align-self: center;
+
+  display: flex;
+  align-items: center;
+
+  height: 42px;
+  border: 1px solid rgb(146, 145, 145);
+  border-radius: 3px;
+  background: white;
+  overflow: hidden;
+}
+.search-bar{
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding-left: 0px;
+  font-family: Roboto, Arial;
+  font-size: 15px;
+}
+.search-logo{
+  height: 100%;
+}
+.search-button{
+  height: 28px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+.head-right{
+  width: 490px;
+  display: flex;
+  align-items: center;
+  font-family: Roboto, Arial;
+}
+.right-info{
+  width: 100px;
+  color: rgb(80, 79, 79);
+  border-right: 1px solid #ddd;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.profile-avatar{
+  width: 50px;
+  margin-left: 40px;
+  cursor: pointer;
+}
+.avatar{
+  width: 20px;
+  padding-left: 14px;
+  margin: 0px;
+}
+.profile{
+  margin-left: 2px;
+  color: rgb(80, 79, 79);
+}
+
+.cart{
+  width: 40px;
+  margin-left: 40px;
+  cursor: pointer;
+}
+.cart-logo{
+  width: 20px;
+  padding-left: 8px;
+}
+.cart-info{
+  margin-left: 4px;
+  color: rgb(80, 79, 79);
+}
+
+.navbar{
+  border-bottom: 1px solid #ddd;
+  background: white;
+  height: 52px;
+}
+
+.nav-inner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  height: 52px;
+}
+.nav-info{
+  font-family: Roboto,Arial;
+  color: rgb(80, 79, 79);
+  cursor: pointer;
+}
+.nav-info:hover{
+  color: #9f2089;
+  font-weight: 500;
+}
